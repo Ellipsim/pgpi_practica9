@@ -1,1 +1,2 @@
 ﻿Modulo de calculo de estadisticas
+Funcion para mostrar estadisticas por usuario
