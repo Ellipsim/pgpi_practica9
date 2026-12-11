@@ -1,1 +1,2 @@
 ﻿Modulo de generacion de informes
+Funcion para exportar informes a PDF
